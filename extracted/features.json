@@ -1,0 +1,41 @@
+{
+  "interview1": {
+    "duration": 219.179,
+    "energy_mean": 0.097582,
+    "energy_var": 0.00225821,
+    "zcr_mean": 0.070116,
+    "zcr_var": 0.00320418,
+    "spectral_centroid_mean": 1100.301,
+    "spectral_centroid_var": 477689.791,
+    "pause_ratio": 0.066,
+    "speech_rate": 31.253,
+    "face_ratio": 1.0,
+    "smile_ratio": 0.9
+  },
+  "interview2": {
+    "duration": 200.128,
+    "energy_mean": 0.086391,
+    "energy_var": 0.00303893,
+    "zcr_mean": 0.083862,
+    "zcr_var": 0.00757162,
+    "spectral_centroid_mean": 1125.914,
+    "spectral_centroid_var": 796831.114,
+    "pause_ratio": 0.1281,
+    "speech_rate": 31.255,
+    "face_ratio": 1.0,
+    "smile_ratio": 0.44
+  },
+  "interview3": {
+    "duration": 217.984,
+    "energy_mean": 0.111888,
+    "energy_var": 0.00645856,
+    "zcr_mean": 0.08114,
+    "zcr_var": 0.00669315,
+    "spectral_centroid_mean": 1131.791,
+    "spectral_centroid_var": 741610.636,
+    "pause_ratio": 0.1631,
+    "speech_rate": 31.2546,
+    "face_ratio": 1.0,
+    "smile_ratio": 0.96
+  }
+}

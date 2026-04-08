@@ -1,0 +1,23 @@
+{
+    "interview1": {
+        "confidence": 80,
+        "nervousness": 20,
+        "professionalism": 75,
+        "friendliness": 90,
+        "communication": 85
+    },
+    "interview2": {
+        "confidence": 60,
+        "nervousness": 45,
+        "professionalism": 65,
+        "friendliness": 55,
+        "communication": 65
+    },
+    "interview3": {
+        "confidence": 70,
+        "nervousness": 60,
+        "professionalism": 70,
+        "friendliness": 95,
+        "communication": 60
+    }
+}
